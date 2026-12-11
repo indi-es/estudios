@@ -26,7 +26,7 @@
       },
       "code": "ENOTFOUND"
     },
-    "date": "2026-12-10T14:52:38.489Z"
+    "date": "2026-12-11T15:52:48.737Z"
   },
   {
     "link": "https://www.fuxcorp.net/",
@@ -55,7 +55,7 @@
       },
       "code": "ENOTFOUND"
     },
-    "date": "2026-12-10T14:52:39.630Z"
+    "date": "2026-12-11T15:52:49.918Z"
   },
   {
     "link": "https://gargamel-estudio.com/en/",
@@ -83,14 +83,14 @@
         "maxBodyLength": -1
       }
     },
-    "date": "2026-12-10T14:52:40.331Z"
+    "date": "2026-12-11T15:52:50.687Z"
   },
   {
     "link": "https://www.mechastudios.com/",
     "error": {
-      "message": "Request failed with status code 404",
+      "message": "Request failed with status code 530",
       "name": "Error",
-      "stack": "Error: Request failed with status code 404\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at settle (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/settle.js:17:12)\n    at IncomingMessage.handleStreamEnd (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:260:11)\n    at IncomingMessage.emit (node:events:526:24)\n    at endReadableNT (node:internal/streams/readable:2147:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
+      "stack": "Error: Request failed with status code 530\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at settle (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/settle.js:17:12)\n    at IncomingMessage.handleStreamEnd (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:260:11)\n    at IncomingMessage.emit (node:events:526:24)\n    at endReadableNT (node:internal/streams/readable:2147:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
       "config": {
         "url": "https://www.mechastudios.com/",
         "method": "get",
@@ -111,210 +111,7 @@
         "maxBodyLength": -1
       }
     },
-    "date": "2026-12-10T14:52:41.097Z"
-  },
-  {
-    "link": "http://www.alonsomartin.mx/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:_http_client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "http://www.alonsomartin.mx/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.384Z"
-  },
-  {
-    "link": "http://www.mumnotproud.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:_http_client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "http://www.mumnotproud.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.402Z"
-  },
-  {
-    "link": "https://www.navegante-entertainment.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "https://www.navegante-entertainment.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.402Z"
-  },
-  {
-    "link": "https://ncite.mx/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "https://ncite.mx/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.403Z"
-  },
-  {
-    "link": "https://neverendingames.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "https://neverendingames.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.403Z"
-  },
-  {
-    "link": "http://novemtails.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:_http_client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "http://novemtails.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.404Z"
-  },
-  {
-    "link": "http://ogrepixel.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:_http_client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "http://ogrepixel.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:41.404Z"
+    "date": "2026-12-11T15:52:51.338Z"
   },
   {
     "link": "https://patolistudio.com/",
@@ -343,7 +140,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.404Z"
+    "date": "2026-12-11T15:52:51.858Z"
   },
   {
     "link": "https://pinkbeargames.com/",
@@ -372,7 +169,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.404Z"
+    "date": "2026-12-11T15:52:51.858Z"
   },
   {
     "link": "https://www.presentcreative.com/",
@@ -401,7 +198,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.405Z"
+    "date": "2026-12-11T15:52:51.858Z"
   },
   {
     "link": "https://rckgames.com/",
@@ -430,7 +227,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.405Z"
+    "date": "2026-12-11T15:52:51.859Z"
   },
   {
     "link": "http://www.seashellstudio.mx/en/home/",
@@ -459,7 +256,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.859Z"
   },
   {
     "link": "https://www.shibidubi.com/",
@@ -488,7 +285,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.859Z"
   },
   {
     "link": "http://squad.com.mx/",
@@ -517,7 +314,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.859Z"
   },
   {
     "link": "http://www.supermegapunch.com/",
@@ -546,7 +343,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.859Z"
   },
   {
     "link": "http://www.tagwizz.com/",
@@ -575,7 +372,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.859Z"
   },
   {
     "link": "https://www.thedreamerians.com/",
@@ -604,7 +401,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.860Z"
   },
   {
     "link": "https://www.tokyoplay.com/",
@@ -633,7 +430,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.407Z"
+    "date": "2026-12-11T15:52:51.860Z"
   },
   {
     "link": "https://www.wabisabi.games/",
@@ -662,7 +459,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.408Z"
+    "date": "2026-12-11T15:52:51.860Z"
   },
   {
     "link": "https://www.wasdstudio.com/",
@@ -691,7 +488,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.408Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "http://www.washawasha.com/",
@@ -720,7 +517,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.408Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "https://wetheforcestudios.com/",
@@ -749,7 +546,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.409Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "https://nelpastel.mx/",
@@ -778,7 +575,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.409Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "https://moshaonline.com",
@@ -807,7 +604,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.409Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "http://megalixirgames.com/",
@@ -836,7 +633,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.410Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "http://sdplay.mx/",
@@ -865,7 +662,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.410Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "https://luxzord122.wixsite.com/rainbowmaddness",
@@ -894,7 +691,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.410Z"
+    "date": "2026-12-11T15:52:51.861Z"
   },
   {
     "link": "https://mismatch.studio/",
@@ -923,7 +720,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.410Z"
+    "date": "2026-12-11T15:52:51.862Z"
   },
   {
     "link": "https://www.xibalbastudios.com/",
@@ -952,7 +749,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.411Z"
+    "date": "2026-12-11T15:52:51.863Z"
   },
   {
     "link": "https://www.2dnutz.com/",
@@ -981,7 +778,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.411Z"
+    "date": "2026-12-11T15:52:51.863Z"
   },
   {
     "link": "https://eliptica.com.mx/",
@@ -1010,7 +807,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.412Z"
+    "date": "2026-12-11T15:52:51.863Z"
   },
   {
     "link": "https://www.ludolab.org/",
@@ -1039,7 +836,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.412Z"
+    "date": "2026-12-11T15:52:51.863Z"
   },
   {
     "link": "https://www.thescorchfarer.com/",
@@ -1068,7 +865,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.413Z"
+    "date": "2026-12-11T15:52:51.863Z"
   },
   {
     "link": "https://amano.games",
@@ -1097,7 +894,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.413Z"
+    "date": "2026-12-11T15:52:51.863Z"
   },
   {
     "link": "https://ectoplasma.mx/",
@@ -1126,7 +923,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.413Z"
+    "date": "2026-12-11T15:52:51.865Z"
   },
   {
     "link": "https://trespixeles.mx",
@@ -1155,7 +952,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.414Z"
+    "date": "2026-12-11T15:52:51.865Z"
   },
   {
     "link": "https://www.binmatter.com/",
@@ -1184,7 +981,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.414Z"
+    "date": "2026-12-11T15:52:51.865Z"
   },
   {
     "link": "https://www.keywordsstudios.com/",
@@ -1213,7 +1010,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.415Z"
+    "date": "2026-12-11T15:52:51.865Z"
   },
   {
     "link": "https://www.metastudios.jp/",
@@ -1242,7 +1039,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.415Z"
+    "date": "2026-12-11T15:52:51.865Z"
   },
   {
     "link": "https://watanoge.com/",
@@ -1271,7 +1068,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.416Z"
+    "date": "2026-12-11T15:52:51.865Z"
   },
   {
     "link": "https://unboxed.games",
@@ -1300,7 +1097,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.416Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "http://thirdworldproductions.com.mx/",
@@ -1329,7 +1126,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.416Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "https://www.originalfiregames.com/",
@@ -1358,7 +1155,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.417Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "https://brainwash-gang.itch.io",
@@ -1387,7 +1184,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.417Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "http://the-bigkey.com/",
@@ -1416,7 +1213,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.417Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "http://www.pixelarium.com.mx/",
@@ -1445,7 +1242,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.418Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "http://deathrosa.com/",
@@ -1474,7 +1271,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.418Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "https://amberstudio.com/",
@@ -1503,7 +1300,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.418Z"
+    "date": "2026-12-11T15:52:51.867Z"
   },
   {
     "link": "https://medio-inestable.github.io/",
@@ -1532,7 +1329,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.419Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "http://alusorstroke.com",
@@ -1561,7 +1358,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.419Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "https://www.arcellasound.com/",
@@ -1590,7 +1387,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.419Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "https://www.bunkermedia.com.mx/",
@@ -1619,7 +1416,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.420Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "http://www.dreidel.mx/",
@@ -1648,7 +1445,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.420Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "https://www.popslinger.com/",
@@ -1677,7 +1474,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.420Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "https://www.darkdust.mx/",
@@ -1706,7 +1503,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.421Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "https://www.bcmedialab.com/",
@@ -1735,7 +1532,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.421Z"
+    "date": "2026-12-11T15:52:51.869Z"
   },
   {
     "link": "https://hammerbyte.com/",
@@ -1764,7 +1561,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.422Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "https://www.snatchstudios.com/",
@@ -1793,7 +1590,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.422Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "https://tortugaxel.com/",
@@ -1822,7 +1619,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.422Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "http://www.poiesusgames.com.mx/",
@@ -1851,7 +1648,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.422Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "https://www.5x5gaming.com",
@@ -1880,7 +1677,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.422Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "http://animactiva.mx",
@@ -1909,7 +1706,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.422Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "https://www.youtube.com/channel/UC4a4bLgsQlWt9kXrRsOZSXA",
@@ -1938,7 +1735,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.423Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "http://www.chundos.com",
@@ -1967,7 +1764,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.423Z"
+    "date": "2026-12-11T15:52:51.871Z"
   },
   {
     "link": "https://etherlightstudios.com",
@@ -1996,7 +1793,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.423Z"
+    "date": "2026-12-11T15:52:51.873Z"
   },
   {
     "link": "https://www.figment.com.mx/",
@@ -2025,7 +1822,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.423Z"
+    "date": "2026-12-11T15:52:51.873Z"
   },
   {
     "link": "https://goldenpie.com",
@@ -2054,7 +1851,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.423Z"
+    "date": "2026-12-11T15:52:51.873Z"
   },
   {
     "link": "https://www.gyroscopik.com",
@@ -2083,7 +1880,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.424Z"
+    "date": "2026-12-11T15:52:51.874Z"
   },
   {
     "link": "https://www.maculainteractive.com",
@@ -2112,7 +1909,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.424Z"
+    "date": "2026-12-11T15:52:51.874Z"
   },
   {
     "link": "http://mars-games.net/",
@@ -2141,7 +1938,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.424Z"
+    "date": "2026-12-11T15:52:51.874Z"
   },
   {
     "link": "https://linktr.ee/teporingosgames",
@@ -2170,7 +1967,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.425Z"
+    "date": "2026-12-11T15:52:51.874Z"
   },
   {
     "link": "https://2think.itch.io",
@@ -2199,7 +1996,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.425Z"
+    "date": "2026-12-11T15:52:51.874Z"
   },
   {
     "link": "https://amensgames.com",
@@ -2228,7 +2025,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.425Z"
+    "date": "2026-12-11T15:52:51.874Z"
   },
   {
     "link": "https://bewolfstudio.com",
@@ -2257,7 +2054,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.426Z"
+    "date": "2026-12-11T15:52:51.876Z"
   },
   {
     "link": "https://calixjumio.me",
@@ -2286,7 +2083,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.426Z"
+    "date": "2026-12-11T15:52:51.876Z"
   },
   {
     "link": "https://www.deviantart.com/daltair",
@@ -2315,7 +2112,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.427Z"
+    "date": "2026-12-11T15:52:51.876Z"
   },
   {
     "link": "https://www.darkdust.mx",
@@ -2344,7 +2141,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.427Z"
+    "date": "2026-12-11T15:52:51.877Z"
   },
   {
     "link": "https://www.digitalvaultstudio.com/en/",
@@ -2373,7 +2170,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.427Z"
+    "date": "2026-12-11T15:52:51.877Z"
   },
   {
     "link": "https://gamesrom.com.mx",
@@ -2402,7 +2199,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.427Z"
+    "date": "2026-12-11T15:52:51.877Z"
   },
   {
     "link": "https://www.globant.com",
@@ -2431,7 +2228,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.878Z"
   },
   {
     "link": "https://ihtoa.games",
@@ -2460,7 +2257,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.878Z"
   },
   {
     "link": "https://www.infinityward.com",
@@ -2489,7 +2286,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.879Z"
   },
   {
     "link": "http://learny.com.mx",
@@ -2518,7 +2315,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.879Z"
   },
   {
     "link": "https://www.lionbridge.com",
@@ -2547,7 +2344,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.880Z"
   },
   {
     "link": "https://nachonlab.itch.io",
@@ -2576,7 +2373,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.880Z"
   },
   {
     "link": "https://vrdemons.com",
@@ -2605,7 +2402,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.429Z"
+    "date": "2026-12-11T15:52:51.880Z"
   },
   {
     "link": "https://www.linkedin.com/company/oddmenin-studios/about/",
@@ -2634,7 +2431,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.430Z"
+    "date": "2026-12-11T15:52:51.880Z"
   },
   {
     "link": "https://oribewaregames.com/landingoribewaregames/",
@@ -2663,7 +2460,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.430Z"
+    "date": "2026-12-11T15:52:51.880Z"
   },
   {
     "link": "https://www.pinknoisestudios.com",
@@ -2692,7 +2489,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.430Z"
+    "date": "2026-12-11T15:52:51.880Z"
   },
   {
     "link": "https://spaceboy.mx",
@@ -2721,7 +2518,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.431Z"
+    "date": "2026-12-11T15:52:51.882Z"
   },
   {
     "link": "https://www.seberygames.com",
@@ -2750,7 +2547,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.431Z"
+    "date": "2026-12-11T15:52:51.882Z"
   },
   {
     "link": "https://www.linkedin.com/company/rockpoli-games/about/",
@@ -2779,7 +2576,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.431Z"
+    "date": "2026-12-11T15:52:51.882Z"
   },
   {
     "link": "https://twitter.com/ra6tz",
@@ -2808,7 +2605,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.431Z"
+    "date": "2026-12-11T15:52:51.882Z"
   },
   {
     "link": "https://www.ptw.com",
@@ -2837,7 +2634,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.432Z"
+    "date": "2026-12-11T15:52:51.882Z"
   },
   {
     "link": "https://www.playstudios.com",
@@ -2866,7 +2663,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.432Z"
+    "date": "2026-12-11T15:52:51.882Z"
   },
   {
     "link": "https://www.imcsw.com",
@@ -2895,7 +2692,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.432Z"
+    "date": "2026-12-11T15:52:51.883Z"
   },
   {
     "link": "https://sketchy-ceviche.carrd.co/",
@@ -2924,7 +2721,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.433Z"
+    "date": "2026-12-11T15:52:51.883Z"
   },
   {
     "link": "https://linktr.ee/culto_interactivo",
@@ -2953,7 +2750,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.433Z"
+    "date": "2026-12-11T15:52:51.884Z"
   },
   {
     "link": "https://panditastudio.com",
@@ -2982,7 +2779,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.433Z"
+    "date": "2026-12-11T15:52:51.884Z"
   },
   {
     "link": "https://www.kickstarter.com/projects/nuezware/rain-in-the-abyss-a-survivalhorror-metroidvania",
@@ -3011,7 +2808,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.433Z"
+    "date": "2026-12-11T15:52:51.884Z"
   },
   {
     "link": "https://masterpose.dev/",
@@ -3040,7 +2837,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.433Z"
+    "date": "2026-12-11T15:52:51.884Z"
   },
   {
     "link": "https://www.most.mx/",
@@ -3069,7 +2866,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.434Z"
+    "date": "2026-12-11T15:52:51.886Z"
   },
   {
     "link": "https://heskil.com",
@@ -3098,7 +2895,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.434Z"
+    "date": "2026-12-11T15:52:51.886Z"
   },
   {
     "link": "https://www.headlessvideogames.com/",
@@ -3127,7 +2924,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.434Z"
+    "date": "2026-12-11T15:52:51.886Z"
   },
   {
     "link": "https://www.raptware.com/",
@@ -3156,7 +2953,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.434Z"
+    "date": "2026-12-11T15:52:51.886Z"
   },
   {
     "link": "https://www.delphyedu.com/",
@@ -3185,7 +2982,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.886Z"
   },
   {
     "link": "https://linktr.ee/savagekitties",
@@ -3214,7 +3011,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.886Z"
   },
   {
     "link": "https://oniricmob.com/",
@@ -3243,7 +3040,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.887Z"
   },
   {
     "link": "https://www.susgamesdev.com",
@@ -3272,7 +3069,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.887Z"
   },
   {
     "link": "https://ciberflystudios.com",
@@ -3301,7 +3098,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.887Z"
   },
   {
     "link": "https://bliuperstudios.com/",
@@ -3330,7 +3127,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.888Z"
   },
   {
     "link": "https://www.skydiverstudio.com/",
@@ -3359,7 +3156,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.888Z"
   },
   {
     "link": "https://www.tachidogames.com/",
@@ -3388,7 +3185,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.436Z"
+    "date": "2026-12-11T15:52:51.888Z"
   },
   {
     "link": "https://everbluestudio.com/",
@@ -3417,7 +3214,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.437Z"
+    "date": "2026-12-11T15:52:51.889Z"
   },
   {
     "link": "https://salem-electronica.itch.io/",
@@ -3446,7 +3243,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.437Z"
+    "date": "2026-12-11T15:52:51.890Z"
   },
   {
     "link": "https://linktr.ee/TeamIgloo",
@@ -3475,7 +3272,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.437Z"
+    "date": "2026-12-11T15:52:51.890Z"
   },
   {
     "link": "https://www.braindeadrabbit.com/",
@@ -3504,7 +3301,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.437Z"
+    "date": "2026-12-11T15:52:51.891Z"
   },
   {
     "link": "https://store.steampowered.com/publisher/skullqueensgames",
@@ -3533,7 +3330,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.438Z"
+    "date": "2026-12-11T15:52:51.891Z"
   },
   {
     "link": "https://play.google.com/store/apps/dev?id=6815415802427117952",
@@ -3562,7 +3359,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.438Z"
+    "date": "2026-12-11T15:52:51.891Z"
   },
   {
     "link": "https://megagamestudios.com/",
@@ -3591,7 +3388,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.438Z"
+    "date": "2026-12-11T15:52:51.891Z"
   },
   {
     "link": "https://ashfallsoftware.com/",
@@ -3620,7 +3417,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.438Z"
+    "date": "2026-12-11T15:52:51.891Z"
   },
   {
     "link": "https://chococosmosgames.com/",
@@ -3649,7 +3446,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.439Z"
+    "date": "2026-12-11T15:52:51.891Z"
   },
   {
     "link": "https://www.programensostudios.com/",
@@ -3678,7 +3475,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.439Z"
+    "date": "2026-12-11T15:52:51.892Z"
   },
   {
     "link": "https://www.craftedmayhem.studio/",
@@ -3707,7 +3504,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.439Z"
+    "date": "2026-12-11T15:52:51.892Z"
   },
   {
     "link": "https://store.steampowered.com/app/4994150/Cat_Stack/",
@@ -3736,7 +3533,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:41.440Z"
+    "date": "2026-12-11T15:52:51.893Z"
   },
   {
     "link": "http://artefactoestudio.com/",
@@ -3765,7 +3562,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:42.246Z"
+    "date": "2026-12-11T15:52:52.625Z"
   },
   {
     "link": "http://www.bigminigeek.com/",
@@ -3794,36 +3591,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:42.580Z"
-  },
-  {
-    "link": "https://carbonmachina.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "https://carbonmachina.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-10T14:52:43.372Z"
+    "date": "2026-12-11T15:52:52.925Z"
   },
   {
     "link": "https://cgbot.com/",
@@ -3852,7 +3620,36 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:43.396Z"
+    "date": "2026-12-11T15:52:53.627Z"
+  },
+  {
+    "link": "https://carbonmachina.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://carbonmachina.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-11T15:52:53.676Z"
   },
   {
     "link": "http://www.ensenasoft.com/",
@@ -3881,7 +3678,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:43.965Z"
+    "date": "2026-12-11T15:52:54.127Z"
   },
   {
     "link": "http://gamecoderstudios.com/",
@@ -3910,7 +3707,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:44.754Z"
+    "date": "2026-12-11T15:52:55.024Z"
   },
   {
     "link": "http://halberdstudios.com/",
@@ -3939,7 +3736,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:45.047Z"
+    "date": "2026-12-11T15:52:55.361Z"
   },
   {
     "link": "http://hollowgames.com.mx/",
@@ -3968,7 +3765,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:45.166Z"
+    "date": "2026-12-11T15:52:55.424Z"
   },
   {
     "link": "https://www.inmersys.com/",
@@ -3997,7 +3794,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:45.275Z"
+    "date": "2026-12-11T15:52:55.509Z"
   },
   {
     "link": "https://www.karaokulta.com/",
@@ -4026,7 +3823,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:45.525Z"
+    "date": "2026-12-11T15:52:55.815Z"
   },
   {
     "link": "http://larvagamestudios.com/",
@@ -4055,7 +3852,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:45.557Z"
+    "date": "2026-12-11T15:52:55.894Z"
   },
   {
     "link": "http://www.maneatergames.com/",
@@ -4084,7 +3881,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:46.012Z"
+    "date": "2026-12-11T15:52:56.300Z"
   },
   {
     "link": "http://minibuu.com/",
@@ -4113,6 +3910,122 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-10T14:52:46.306Z"
+    "date": "2026-12-11T15:52:56.393Z"
+  },
+  {
+    "link": "http://www.mumnotproud.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.mumnotproud.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-11T15:52:56.609Z"
+  },
+  {
+    "link": "http://novemtails.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://novemtails.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-11T15:52:56.712Z"
+  },
+  {
+    "link": "https://www.navegante-entertainment.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:_http_client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.navegante-entertainment.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-11T15:52:57.109Z"
+  },
+  {
+    "link": "http://www.alonsomartin.mx/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:_http_client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.alonsomartin.mx/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-11T15:52:58.074Z"
   }
 ]
