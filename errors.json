@@ -26,7 +26,7 @@
       },
       "code": "ENOTFOUND"
     },
-    "date": "2026-12-22T07:05:57.628Z"
+    "date": "2026-12-23T06:39:19.878Z"
   },
   {
     "link": "https://www.fuxcorp.net/",
@@ -55,7 +55,7 @@
       },
       "code": "ENOTFOUND"
     },
-    "date": "2026-12-22T07:05:58.399Z"
+    "date": "2026-12-23T06:39:21.121Z"
   },
   {
     "link": "https://gargamel-estudio.com/en/",
@@ -83,14 +83,101 @@
         "maxBodyLength": -1
       }
     },
-    "date": "2026-12-22T07:05:58.987Z"
+    "date": "2026-12-23T06:39:21.862Z"
+  },
+  {
+    "link": "https://squidmakes.games",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://squidmakes.games",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.215Z"
+  },
+  {
+    "link": "http://lunarcrown.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://lunarcrown.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.215Z"
+  },
+  {
+    "link": "http://www.maneatergames.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.maneatergames.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.215Z"
   },
   {
     "link": "https://www.mechastudios.com/",
     "error": {
-      "message": "Request failed with status code 404",
+      "message": "timeout of 50000ms exceeded",
       "name": "Error",
-      "stack": "Error: Request failed with status code 404\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at settle (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/settle.js:17:12)\n    at IncomingMessage.handleStreamEnd (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:260:11)\n    at IncomingMessage.emit (node:events:526:24)\n    at endReadableNT (node:internal/streams/readable:2147:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
         "url": "https://www.mechastudios.com/",
         "method": "get",
@@ -109,16 +196,452 @@
         "xsrfHeaderName": "X-XSRF-TOKEN",
         "maxContentLength": -1,
         "maxBodyLength": -1
-      }
+      },
+      "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:05:59.469Z"
+    "date": "2026-12-23T06:39:22.215Z"
+  },
+  {
+    "link": "https://matrixcorestudio.com",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://matrixcorestudio.com",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.215Z"
+  },
+  {
+    "link": "http://minibuu.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://minibuu.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.215Z"
+  },
+  {
+    "link": "http://www.mumnotproud.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.mumnotproud.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.216Z"
+  },
+  {
+    "link": "https://www.navegante-entertainment.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.navegante-entertainment.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.216Z"
+  },
+  {
+    "link": "https://ncite.mx/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://ncite.mx/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.216Z"
+  },
+  {
+    "link": "https://neverendingames.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://neverendingames.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.217Z"
+  },
+  {
+    "link": "http://novemtails.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://novemtails.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.217Z"
+  },
+  {
+    "link": "http://ogrepixel.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://ogrepixel.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.217Z"
+  },
+  {
+    "link": "https://patolistudio.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://patolistudio.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.217Z"
+  },
+  {
+    "link": "https://pinkbeargames.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://pinkbeargames.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.218Z"
+  },
+  {
+    "link": "https://www.presentcreative.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.presentcreative.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.219Z"
+  },
+  {
+    "link": "https://rckgames.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://rckgames.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.219Z"
+  },
+  {
+    "link": "http://www.seashellstudio.mx/en/home/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.seashellstudio.mx/en/home/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.219Z"
+  },
+  {
+    "link": "https://www.shibidubi.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.shibidubi.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.220Z"
+  },
+  {
+    "link": "http://squad.com.mx/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://squad.com.mx/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.220Z"
   },
   {
     "link": "http://www.supermegapunch.com/",
     "error": {
-      "message": "getaddrinfo ENOTFOUND www.supermegapunch.com",
+      "message": "timeout of 50000ms exceeded",
       "name": "Error",
-      "stack": "Error: getaddrinfo ENOTFOUND www.supermegapunch.com\n    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
         "url": "http://www.supermegapunch.com/",
         "method": "get",
@@ -138,16 +661,74 @@
         "maxContentLength": -1,
         "maxBodyLength": -1
       },
-      "code": "ENOTFOUND"
+      "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:00.518Z"
+    "date": "2026-12-23T06:39:22.220Z"
+  },
+  {
+    "link": "http://www.tagwizz.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.tagwizz.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.220Z"
+  },
+  {
+    "link": "https://www.thedreamerians.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.thedreamerians.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.220Z"
   },
   {
     "link": "https://www.tokyoplay.com/",
     "error": {
-      "message": "read ECONNRESET",
+      "message": "timeout of 50000ms exceeded",
       "name": "Error",
-      "stack": "Error: read ECONNRESET\n    at TLSWrap.onStreamRead (node:internal/stream_base_commons:221:20)",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
         "url": "https://www.tokyoplay.com/",
         "method": "get",
@@ -167,16 +748,190 @@
         "maxContentLength": -1,
         "maxBodyLength": -1
       },
-      "code": "ECONNRESET"
+      "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:00.681Z"
+    "date": "2026-12-23T06:39:22.220Z"
+  },
+  {
+    "link": "https://www.wabisabi.games/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.wabisabi.games/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.222Z"
+  },
+  {
+    "link": "https://www.wasdstudio.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://www.wasdstudio.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.222Z"
+  },
+  {
+    "link": "http://www.washawasha.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://www.washawasha.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.222Z"
+  },
+  {
+    "link": "https://wetheforcestudios.com/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://wetheforcestudios.com/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.223Z"
+  },
+  {
+    "link": "https://nelpastel.mx/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://nelpastel.mx/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.223Z"
+  },
+  {
+    "link": "https://moshaonline.com",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://moshaonline.com",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.224Z"
   },
   {
     "link": "http://megalixirgames.com/",
     "error": {
-      "message": "getaddrinfo ENOTFOUND megalixirgames.com",
+      "message": "timeout of 50000ms exceeded",
       "name": "Error",
-      "stack": "Error: getaddrinfo ENOTFOUND megalixirgames.com\n    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
         "url": "http://megalixirgames.com/",
         "method": "get",
@@ -196,9 +951,38 @@
         "maxContentLength": -1,
         "maxBodyLength": -1
       },
-      "code": "ENOTFOUND"
+      "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:00.858Z"
+    "date": "2026-12-23T06:39:22.224Z"
+  },
+  {
+    "link": "http://sdplay.mx/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "http://sdplay.mx/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.224Z"
   },
   {
     "link": "https://luxzord122.wixsite.com/rainbowmaddness",
@@ -227,7 +1011,36 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.006Z"
+    "date": "2026-12-23T06:39:22.224Z"
+  },
+  {
+    "link": "https://mismatch.studio/",
+    "error": {
+      "message": "timeout of 50000ms exceeded",
+      "name": "Error",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "config": {
+        "url": "https://mismatch.studio/",
+        "method": "get",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/0.21.1"
+        },
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 50000,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1
+      },
+      "code": "ECONNABORTED"
+    },
+    "date": "2026-12-23T06:39:22.225Z"
   },
   {
     "link": "https://www.xibalbastudios.com/",
@@ -256,7 +1069,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.006Z"
+    "date": "2026-12-23T06:39:22.225Z"
   },
   {
     "link": "https://www.2dnutz.com/",
@@ -285,7 +1098,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.006Z"
+    "date": "2026-12-23T06:39:22.226Z"
   },
   {
     "link": "https://eliptica.com.mx/",
@@ -314,7 +1127,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.007Z"
+    "date": "2026-12-23T06:39:22.226Z"
   },
   {
     "link": "https://www.ludolab.org/",
@@ -343,7 +1156,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.007Z"
+    "date": "2026-12-23T06:39:22.226Z"
   },
   {
     "link": "https://www.thescorchfarer.com/",
@@ -372,7 +1185,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.008Z"
+    "date": "2026-12-23T06:39:22.226Z"
   },
   {
     "link": "https://amano.games",
@@ -401,7 +1214,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.009Z"
+    "date": "2026-12-23T06:39:22.228Z"
   },
   {
     "link": "https://ectoplasma.mx/",
@@ -430,7 +1243,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.009Z"
+    "date": "2026-12-23T06:39:22.228Z"
   },
   {
     "link": "https://trespixeles.mx",
@@ -459,7 +1272,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.009Z"
+    "date": "2026-12-23T06:39:22.229Z"
   },
   {
     "link": "https://www.binmatter.com/",
@@ -488,7 +1301,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.010Z"
+    "date": "2026-12-23T06:39:22.229Z"
   },
   {
     "link": "https://www.keywordsstudios.com/",
@@ -517,7 +1330,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.011Z"
+    "date": "2026-12-23T06:39:22.229Z"
   },
   {
     "link": "https://www.metastudios.jp/",
@@ -546,7 +1359,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.011Z"
+    "date": "2026-12-23T06:39:22.229Z"
   },
   {
     "link": "https://watanoge.com/",
@@ -575,7 +1388,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.011Z"
+    "date": "2026-12-23T06:39:22.229Z"
   },
   {
     "link": "https://unboxed.games",
@@ -604,7 +1417,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.011Z"
+    "date": "2026-12-23T06:39:22.231Z"
   },
   {
     "link": "http://thirdworldproductions.com.mx/",
@@ -633,7 +1446,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.011Z"
+    "date": "2026-12-23T06:39:22.231Z"
   },
   {
     "link": "https://www.originalfiregames.com/",
@@ -662,7 +1475,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.012Z"
+    "date": "2026-12-23T06:39:22.231Z"
   },
   {
     "link": "https://brainwash-gang.itch.io",
@@ -691,7 +1504,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.013Z"
+    "date": "2026-12-23T06:39:22.231Z"
   },
   {
     "link": "http://the-bigkey.com/",
@@ -720,7 +1533,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.013Z"
+    "date": "2026-12-23T06:39:22.231Z"
   },
   {
     "link": "http://www.pixelarium.com.mx/",
@@ -749,7 +1562,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.013Z"
+    "date": "2026-12-23T06:39:22.231Z"
   },
   {
     "link": "http://deathrosa.com/",
@@ -778,7 +1591,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.013Z"
+    "date": "2026-12-23T06:39:22.232Z"
   },
   {
     "link": "https://amberstudio.com/",
@@ -807,7 +1620,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.013Z"
+    "date": "2026-12-23T06:39:22.233Z"
   },
   {
     "link": "https://medio-inestable.github.io/",
@@ -836,7 +1649,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.015Z"
+    "date": "2026-12-23T06:39:22.233Z"
   },
   {
     "link": "http://alusorstroke.com",
@@ -865,7 +1678,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.015Z"
+    "date": "2026-12-23T06:39:22.233Z"
   },
   {
     "link": "https://www.arcellasound.com/",
@@ -894,7 +1707,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.015Z"
+    "date": "2026-12-23T06:39:22.233Z"
   },
   {
     "link": "https://www.bunkermedia.com.mx/",
@@ -923,7 +1736,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.015Z"
+    "date": "2026-12-23T06:39:22.233Z"
   },
   {
     "link": "http://www.dreidel.mx/",
@@ -952,7 +1765,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.015Z"
+    "date": "2026-12-23T06:39:22.235Z"
   },
   {
     "link": "https://www.popslinger.com/",
@@ -981,7 +1794,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.015Z"
+    "date": "2026-12-23T06:39:22.235Z"
   },
   {
     "link": "https://www.darkdust.mx/",
@@ -1010,7 +1823,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.017Z"
+    "date": "2026-12-23T06:39:22.235Z"
   },
   {
     "link": "https://www.bcmedialab.com/",
@@ -1039,7 +1852,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.017Z"
+    "date": "2026-12-23T06:39:22.235Z"
   },
   {
     "link": "https://hammerbyte.com/",
@@ -1068,7 +1881,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.017Z"
+    "date": "2026-12-23T06:39:22.235Z"
   },
   {
     "link": "https://www.snatchstudios.com/",
@@ -1097,7 +1910,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.017Z"
+    "date": "2026-12-23T06:39:22.237Z"
   },
   {
     "link": "https://tortugaxel.com/",
@@ -1126,7 +1939,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.017Z"
+    "date": "2026-12-23T06:39:22.237Z"
   },
   {
     "link": "http://www.poiesusgames.com.mx/",
@@ -1155,7 +1968,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.017Z"
+    "date": "2026-12-23T06:39:22.238Z"
   },
   {
     "link": "https://www.5x5gaming.com",
@@ -1184,7 +1997,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.019Z"
+    "date": "2026-12-23T06:39:22.238Z"
   },
   {
     "link": "http://animactiva.mx",
@@ -1213,7 +2026,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.019Z"
+    "date": "2026-12-23T06:39:22.238Z"
   },
   {
     "link": "https://www.youtube.com/channel/UC4a4bLgsQlWt9kXrRsOZSXA",
@@ -1242,7 +2055,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.019Z"
+    "date": "2026-12-23T06:39:22.238Z"
   },
   {
     "link": "http://www.chundos.com",
@@ -1271,7 +2084,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.019Z"
+    "date": "2026-12-23T06:39:22.239Z"
   },
   {
     "link": "https://etherlightstudios.com",
@@ -1300,7 +2113,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.019Z"
+    "date": "2026-12-23T06:39:22.239Z"
   },
   {
     "link": "https://www.figment.com.mx/",
@@ -1329,7 +2142,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.021Z"
+    "date": "2026-12-23T06:39:22.240Z"
   },
   {
     "link": "https://goldenpie.com",
@@ -1358,7 +2171,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.021Z"
+    "date": "2026-12-23T06:39:22.240Z"
   },
   {
     "link": "https://www.gyroscopik.com",
@@ -1387,7 +2200,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.021Z"
+    "date": "2026-12-23T06:39:22.240Z"
   },
   {
     "link": "https://www.maculainteractive.com",
@@ -1416,7 +2229,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.021Z"
+    "date": "2026-12-23T06:39:22.240Z"
   },
   {
     "link": "http://mars-games.net/",
@@ -1445,7 +2258,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.021Z"
+    "date": "2026-12-23T06:39:22.242Z"
   },
   {
     "link": "https://linktr.ee/teporingosgames",
@@ -1474,7 +2287,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.023Z"
+    "date": "2026-12-23T06:39:22.242Z"
   },
   {
     "link": "https://2think.itch.io",
@@ -1503,7 +2316,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.023Z"
+    "date": "2026-12-23T06:39:22.243Z"
   },
   {
     "link": "https://amensgames.com",
@@ -1532,7 +2345,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.023Z"
+    "date": "2026-12-23T06:39:22.243Z"
   },
   {
     "link": "https://bewolfstudio.com",
@@ -1561,7 +2374,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.023Z"
+    "date": "2026-12-23T06:39:22.243Z"
   },
   {
     "link": "https://calixjumio.me",
@@ -1590,7 +2403,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.024Z"
+    "date": "2026-12-23T06:39:22.243Z"
   },
   {
     "link": "https://www.deviantart.com/daltair",
@@ -1619,7 +2432,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.024Z"
+    "date": "2026-12-23T06:39:22.245Z"
   },
   {
     "link": "https://www.darkdust.mx",
@@ -1648,7 +2461,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.025Z"
+    "date": "2026-12-23T06:39:22.245Z"
   },
   {
     "link": "https://www.digitalvaultstudio.com/en/",
@@ -1677,7 +2490,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.025Z"
+    "date": "2026-12-23T06:39:22.245Z"
   },
   {
     "link": "https://gamesrom.com.mx",
@@ -1706,7 +2519,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.025Z"
+    "date": "2026-12-23T06:39:22.245Z"
   },
   {
     "link": "https://www.globant.com",
@@ -1735,7 +2548,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.027Z"
+    "date": "2026-12-23T06:39:22.245Z"
   },
   {
     "link": "https://ihtoa.games",
@@ -1764,7 +2577,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.027Z"
+    "date": "2026-12-23T06:39:22.247Z"
   },
   {
     "link": "https://www.infinityward.com",
@@ -1793,7 +2606,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.027Z"
+    "date": "2026-12-23T06:39:22.247Z"
   },
   {
     "link": "http://learny.com.mx",
@@ -1822,7 +2635,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.027Z"
+    "date": "2026-12-23T06:39:22.249Z"
   },
   {
     "link": "https://www.lionbridge.com",
@@ -1851,7 +2664,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.028Z"
+    "date": "2026-12-23T06:39:22.249Z"
   },
   {
     "link": "https://nachonlab.itch.io",
@@ -1880,7 +2693,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.030Z"
+    "date": "2026-12-23T06:39:22.250Z"
   },
   {
     "link": "https://vrdemons.com",
@@ -1909,7 +2722,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.030Z"
+    "date": "2026-12-23T06:39:22.250Z"
   },
   {
     "link": "https://www.linkedin.com/company/oddmenin-studios/about/",
@@ -1938,7 +2751,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.030Z"
+    "date": "2026-12-23T06:39:22.250Z"
   },
   {
     "link": "https://oribewaregames.com/landingoribewaregames/",
@@ -1967,7 +2780,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.030Z"
+    "date": "2026-12-23T06:39:22.250Z"
   },
   {
     "link": "https://www.pinknoisestudios.com",
@@ -1996,7 +2809,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.031Z"
+    "date": "2026-12-23T06:39:22.252Z"
   },
   {
     "link": "https://spaceboy.mx",
@@ -2025,7 +2838,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.031Z"
+    "date": "2026-12-23T06:39:22.252Z"
   },
   {
     "link": "https://www.seberygames.com",
@@ -2054,7 +2867,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.031Z"
+    "date": "2026-12-23T06:39:22.252Z"
   },
   {
     "link": "https://www.linkedin.com/company/rockpoli-games/about/",
@@ -2083,7 +2896,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.033Z"
+    "date": "2026-12-23T06:39:22.252Z"
   },
   {
     "link": "https://twitter.com/ra6tz",
@@ -2112,7 +2925,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.033Z"
+    "date": "2026-12-23T06:39:22.254Z"
   },
   {
     "link": "https://www.ptw.com",
@@ -2141,7 +2954,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.033Z"
+    "date": "2026-12-23T06:39:22.254Z"
   },
   {
     "link": "https://www.playstudios.com",
@@ -2170,7 +2983,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.033Z"
+    "date": "2026-12-23T06:39:22.254Z"
   },
   {
     "link": "https://www.imcsw.com",
@@ -2199,7 +3012,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.034Z"
+    "date": "2026-12-23T06:39:22.255Z"
   },
   {
     "link": "https://sketchy-ceviche.carrd.co/",
@@ -2228,7 +3041,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.034Z"
+    "date": "2026-12-23T06:39:22.255Z"
   },
   {
     "link": "https://linktr.ee/culto_interactivo",
@@ -2257,7 +3070,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.036Z"
+    "date": "2026-12-23T06:39:22.255Z"
   },
   {
     "link": "https://panditastudio.com",
@@ -2286,7 +3099,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.036Z"
+    "date": "2026-12-23T06:39:22.255Z"
   },
   {
     "link": "https://www.kickstarter.com/projects/nuezware/rain-in-the-abyss-a-survivalhorror-metroidvania",
@@ -2315,7 +3128,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.036Z"
+    "date": "2026-12-23T06:39:22.257Z"
   },
   {
     "link": "https://masterpose.dev/",
@@ -2344,7 +3157,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.036Z"
+    "date": "2026-12-23T06:39:22.257Z"
   },
   {
     "link": "https://www.most.mx/",
@@ -2373,7 +3186,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.036Z"
+    "date": "2026-12-23T06:39:22.258Z"
   },
   {
     "link": "https://heskil.com",
@@ -2402,7 +3215,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.037Z"
+    "date": "2026-12-23T06:39:22.258Z"
   },
   {
     "link": "https://www.headlessvideogames.com/",
@@ -2431,7 +3244,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.037Z"
+    "date": "2026-12-23T06:39:22.258Z"
   },
   {
     "link": "https://www.raptware.com/",
@@ -2460,7 +3273,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.038Z"
+    "date": "2026-12-23T06:39:22.259Z"
   },
   {
     "link": "https://www.delphyedu.com/",
@@ -2489,7 +3302,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.038Z"
+    "date": "2026-12-23T06:39:22.259Z"
   },
   {
     "link": "https://linktr.ee/savagekitties",
@@ -2518,7 +3331,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.038Z"
+    "date": "2026-12-23T06:39:22.260Z"
   },
   {
     "link": "https://oniricmob.com/",
@@ -2547,7 +3360,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.039Z"
+    "date": "2026-12-23T06:39:22.260Z"
   },
   {
     "link": "https://www.susgamesdev.com",
@@ -2576,7 +3389,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.039Z"
+    "date": "2026-12-23T06:39:22.260Z"
   },
   {
     "link": "https://ciberflystudios.com",
@@ -2605,7 +3418,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.041Z"
+    "date": "2026-12-23T06:39:22.260Z"
   },
   {
     "link": "https://bliuperstudios.com/",
@@ -2634,7 +3447,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.041Z"
+    "date": "2026-12-23T06:39:22.262Z"
   },
   {
     "link": "https://www.skydiverstudio.com/",
@@ -2663,7 +3476,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.041Z"
+    "date": "2026-12-23T06:39:22.262Z"
   },
   {
     "link": "https://www.tachidogames.com/",
@@ -2692,7 +3505,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.041Z"
+    "date": "2026-12-23T06:39:22.262Z"
   },
   {
     "link": "https://everbluestudio.com/",
@@ -2721,7 +3534,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.041Z"
+    "date": "2026-12-23T06:39:22.263Z"
   },
   {
     "link": "https://salem-electronica.itch.io/",
@@ -2750,7 +3563,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.043Z"
+    "date": "2026-12-23T06:39:22.263Z"
   },
   {
     "link": "https://linktr.ee/TeamIgloo",
@@ -2779,7 +3592,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.043Z"
+    "date": "2026-12-23T06:39:22.263Z"
   },
   {
     "link": "https://www.braindeadrabbit.com/",
@@ -2808,7 +3621,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.043Z"
+    "date": "2026-12-23T06:39:22.263Z"
   },
   {
     "link": "https://store.steampowered.com/publisher/skullqueensgames",
@@ -2837,7 +3650,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.043Z"
+    "date": "2026-12-23T06:39:22.264Z"
   },
   {
     "link": "https://play.google.com/store/apps/dev?id=6815415802427117952",
@@ -2866,7 +3679,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.044Z"
+    "date": "2026-12-23T06:39:22.265Z"
   },
   {
     "link": "https://megagamestudios.com/",
@@ -2895,7 +3708,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.044Z"
+    "date": "2026-12-23T06:39:22.265Z"
   },
   {
     "link": "https://ashfallsoftware.com/",
@@ -2924,7 +3737,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.046Z"
+    "date": "2026-12-23T06:39:22.265Z"
   },
   {
     "link": "https://chococosmosgames.com/",
@@ -2953,7 +3766,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.046Z"
+    "date": "2026-12-23T06:39:22.265Z"
   },
   {
     "link": "https://www.programensostudios.com/",
@@ -2982,7 +3795,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.046Z"
+    "date": "2026-12-23T06:39:22.267Z"
   },
   {
     "link": "https://www.craftedmayhem.studio/",
@@ -3011,7 +3824,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.046Z"
+    "date": "2026-12-23T06:39:22.267Z"
   },
   {
     "link": "https://store.steampowered.com/app/4994150/Cat_Stack/",
@@ -3040,7 +3853,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.046Z"
+    "date": "2026-12-23T06:39:22.267Z"
   },
   {
     "link": "http://artefactoestudio.com/",
@@ -3069,7 +3882,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.240Z"
+    "date": "2026-12-23T06:39:22.759Z"
   },
   {
     "link": "http://www.bigminigeek.com/",
@@ -3098,7 +3911,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:01.789Z"
+    "date": "2026-12-23T06:39:23.865Z"
   },
   {
     "link": "https://carbonmachina.com/",
@@ -3127,7 +3940,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:02.403Z"
+    "date": "2026-12-23T06:39:24.682Z"
   },
   {
     "link": "https://cgbot.com/",
@@ -3156,7 +3969,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:02.626Z"
+    "date": "2026-12-23T06:39:24.803Z"
   },
   {
     "link": "http://www.ensenasoft.com/",
@@ -3185,7 +3998,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:02.997Z"
+    "date": "2026-12-23T06:39:25.410Z"
   },
   {
     "link": "http://gamecoderstudios.com/",
@@ -3214,7 +4027,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:03.455Z"
+    "date": "2026-12-23T06:39:26.231Z"
   },
   {
     "link": "http://halberdstudios.com/",
@@ -3243,7 +4056,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:03.601Z"
+    "date": "2026-12-23T06:39:26.538Z"
   },
   {
     "link": "http://hollowgames.com.mx/",
@@ -3272,7 +4085,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:03.825Z"
+    "date": "2026-12-23T06:39:26.664Z"
   },
   {
     "link": "https://www.inmersys.com/",
@@ -3301,36 +4114,7 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:03.882Z"
-  },
-  {
-    "link": "http://larvagamestudios.com/",
-    "error": {
-      "message": "timeout of 50000ms exceeded",
-      "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
-      "config": {
-        "url": "http://larvagamestudios.com/",
-        "method": "get",
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "User-Agent": "axios/0.21.1"
-        },
-        "transformRequest": [
-          null
-        ],
-        "transformResponse": [
-          null
-        ],
-        "timeout": 50000,
-        "xsrfCookieName": "XSRF-TOKEN",
-        "xsrfHeaderName": "X-XSRF-TOKEN",
-        "maxContentLength": -1,
-        "maxBodyLength": -1
-      },
-      "code": "ECONNABORTED"
-    },
-    "date": "2026-12-22T07:06:04.020Z"
+    "date": "2026-12-23T06:39:26.769Z"
   },
   {
     "link": "https://www.karaokulta.com/",
@@ -3359,16 +4143,16 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:04.038Z"
+    "date": "2026-12-23T06:39:26.920Z"
   },
   {
-    "link": "http://www.maneatergames.com/",
+    "link": "http://larvagamestudios.com/",
     "error": {
       "message": "timeout of 50000ms exceeded",
       "name": "Error",
       "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
-        "url": "http://www.maneatergames.com/",
+        "url": "http://larvagamestudios.com/",
         "method": "get",
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -3388,16 +4172,16 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:04.349Z"
+    "date": "2026-12-23T06:39:27.003Z"
   },
   {
-    "link": "http://minibuu.com/",
+    "link": "http://www.alonsomartin.mx/",
     "error": {
       "message": "timeout of 50000ms exceeded",
       "name": "Error",
-      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at Socket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at Socket.wrapper (node:events:639:12)\n    at Socket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
-        "url": "http://minibuu.com/",
+        "url": "http://www.alonsomartin.mx/",
         "method": "get",
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -3417,16 +4201,16 @@
       },
       "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:04.587Z"
+    "date": "2026-12-23T06:39:27.480Z"
   },
   {
-    "link": "http://squad.com.mx/",
+    "link": "https://www.fockagames.com/",
     "error": {
-      "message": "Request failed with status code 500",
+      "message": "timeout of 50000ms exceeded",
       "name": "Error",
-      "stack": "Error: Request failed with status code 500\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at settle (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/settle.js:17:12)\n    at IncomingMessage.handleStreamEnd (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:260:11)\n    at IncomingMessage.emit (node:events:526:24)\n    at endReadableNT (node:internal/streams/readable:2147:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
+      "stack": "Error: timeout of 50000ms exceeded\n    at createError (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/core/createError.js:16:15)\n    at RedirectableRequest.handleRequestTimeout (/home/runner/work/estudios/estudios/.github/actions/node_modules/axios/lib/adapters/http.js:280:16)\n    at RedirectableRequest.wrapper (node:events:639:12)\n    at RedirectableRequest.emit (node:events:514:20)\n    at eventHandlers.<computed> (/home/runner/work/estudios/estudios/.github/actions/node_modules/follow-redirects/index.js:13:24)\n    at ClientRequest.emit (node:events:514:20)\n    at TLSSocket.emitRequestTimeout (node:internal/http/client:1153:9)\n    at TLSSocket.wrapper (node:events:639:12)\n    at TLSSocket.emit (node:events:526:24)\n    at Socket._onTimeout (node:net:886:8)",
       "config": {
-        "url": "http://squad.com.mx/",
+        "url": "https://www.fockagames.com/",
         "method": "get",
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -3443,8 +4227,9 @@
         "xsrfHeaderName": "X-XSRF-TOKEN",
         "maxContentLength": -1,
         "maxBodyLength": -1
-      }
+      },
+      "code": "ECONNABORTED"
     },
-    "date": "2026-12-22T07:06:05.111Z"
+    "date": "2026-12-23T06:39:32.033Z"
   }
 ]
